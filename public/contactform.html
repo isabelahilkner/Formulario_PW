@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Contato</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css?family=Poppins&display=swap" rel="stylesheet">
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+  <div class="form-container">
+    <form class="contact-form">
+      <h2>CONTATO</h2>
+      <input type="text" id="name" placeholder="Nome completo" required><br>
+      <input type="email" id="email" placeholder="Email" required><br>
+      <input type="text" id="subject" placeholder="Assunto" required><br>
+      <textarea id="message" placeholder="Mensagem" cols="30" rows="8" required></textarea><br>
+      <div class="g-recaptcha" data-sitekey="6LcOkj4uAAAAAL8LiXv-apW8Z4jxF1r6v5rxXa2M"></div><br>
+      <input type="submit" class="submit" value="Enviar Mensagem">
+    </form>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
